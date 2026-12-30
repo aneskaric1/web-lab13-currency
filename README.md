@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/aneskaric1/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://<your-app>.onrender.com
+**Live:** https://web-lab13-currency-rzg2.onrender.com
 
 Converts an amount between eight currencies, including the Bosnian convertible mark (BAM). The rates come from
 the public [Frankfurter](https://frankfurter.dev/) API (European Central Bank). The API has no BAM, so the backend
