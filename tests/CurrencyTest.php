@@ -16,7 +16,7 @@ class CurrencyTest extends TestCase
     {
         $this->assertSame([
             'from' => 'EUR', 'to' => 'USD', 'amount' => 100.0,
-            'rate' => 1.25, 'result' => 999.0, 'date' => '2026-12-29',
+            'rate' => 1.25, 'result' => 125.0, 'date' => '2026-12-29',
         ], Currency::convert(100, 'EUR', 'USD', self::RAW));
     }
 

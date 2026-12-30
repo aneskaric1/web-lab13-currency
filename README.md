@@ -35,4 +35,4 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-<link of the red run>
+https://github.com/aneskaric1/web-lab13-currency/actions/runs/52776235298
