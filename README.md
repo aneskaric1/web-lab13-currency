@@ -1,6 +1,6 @@
 # Currency converter
 
-![CI](https://github.com/<your-username>/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/aneskaric1/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
 
 **Live:** https://<your-app>.onrender.com
 
